@@ -2,8 +2,6 @@
 
 The following stages are intended to extend the lifespan of Areca.
 
-> Last update: 2024-10-21
-
 - `[ ]` Not started
 - `[/]` Work in progress
 - `[X]` Finished
@@ -20,7 +18,7 @@ The following stages are intended to extend the lifespan of Areca.
 > Stage 2 requires stage 1.
 
 - `[X]` Fix Areca launchers
-- `[X]` Support for the current `Java` LTS versions [8, 11, 17, 21]
+- `[X]` Support for the current `Java` LTS versions [25, 21, 17, 11, 8]
 - `[X]` Add missing assets for building release bundles
 - `[X]` Fix build pipeline
 - `[X]` Fix `Check for new version ...` feature.
@@ -63,7 +61,7 @@ The following stages are intended to extend the lifespan of Areca.
 
 **Analysis**
 
-- `[ ]` Update legacy Arecaâ€™s plugin API documentation.
+- `[ ]` Update legacy Areca'€™s plugin API documentation.
 - `[ ]` Develop a demo plugin / Fix `Areca Amazon S3 Plugin`.
 - `[ ]` Document how to develop plugins.
 
