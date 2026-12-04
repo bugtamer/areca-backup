@@ -1,5 +1,10 @@
 # Areca Backup - Versions history
 
+## Version 8.2.7 (released on 2026-12-04)
+
+- Fixed [#4 Version check - minor error](https://sourceforge.net/p/areca-backup/tickets/4/).
+
+
 ## Version 8.2.6 (released on 2026-06-07)
 
 - Fixed "[#3 Windows Locked Files and Locked File Filter crashes](https://sourceforge.net/p/areca-backup/tickets/3/)"

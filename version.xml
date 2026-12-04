@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <versiondata
-    id="8.2.6"
-    date="2026-06-07"
+    id="8.2.7"
+    date="2026-12-04"
     url="https://sourceforge.net/projects/areca-backup/files/"
-    description="Fixed '#3 Windows Locked Files and Locked File Filter crashes' that was an error from the ''Fixed the display of the 'Filter Group' type'' fix in Areca 8.2.5."
+    description="Fixed '#4 Version check - minor error'."
 />
