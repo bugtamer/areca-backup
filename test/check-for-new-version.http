@@ -9,3 +9,9 @@
 ### Check for new version ... (See: src/com/application/areca/ArecaURLs.java)
 GET https://areca-backup.sourceforge.io/version_xml.php HTTP/1.1
 content-type: application/xml
+
+
+
+### PHP on sourceforge.io is not working
+GET https://areca-backup.sourceforge.io/latest/version.xml HTTP/1.1
+content-type: application/xml

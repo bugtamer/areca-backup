@@ -42,7 +42,7 @@ public interface ArecaURLs {
 	public String DONATION_URL = "https://www.paypal.com/cgi-bin/webscr?item_name=Donation+to+Areca+Backup&cmd=_donations&business=olivier.petrucci%40gmail.com&lc=US";
 	public String ARECA_URL       = BASE_URL;
 	public String REGEX_URL       = BASE_URL + "/regex.php";
-    public String VERSION_URL     = BASE_URL + "/version_xml.php";
+    public String VERSION_URL     = BASE_URL + "/latest/version.xml";
     public String BACKUP_COPY_URL = BASE_URL + "/config_backup.php";
     public String PLUGINS_URL     = BASE_URL + "/plugin_list.php";
 }
