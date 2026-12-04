@@ -18,6 +18,6 @@ could mean that other platforms lose support, especially older ones like x86-32.
 **These untested bundles are provided in case they might be useful to someone,
 but support for them is very limited**, at least until a testing environment is available.
 
-Feedback regarding their functionality is welcome.
+[Feedback](https://sourceforge.net/p/areca-backup/discussion/general/thread/39bc928f1c/) regarding their functionality is welcome.
 If positive feedback is received on a bundle's behaviour,
 it will be placed in the top-level folder ("tested") in future releases.
